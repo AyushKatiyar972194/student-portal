@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs | EduSphere</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <i class="bi bi-mortarboard-fill me-2"></i>EduSphere
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item auth-logged-in d-none"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item auth-logged-out"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item auth-logged-out ms-lg-3">
+            <a class="btn btn-primary px-3" href="signup.html">Sign Up</a>
+          </li>
+          <li class="nav-item auth-logged-in d-none ms-lg-3">
+            <button class="btn btn-outline-primary js-logout">Logout</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="badge mb-3">Programs</div>
+          <h1 class="mb-3">Curriculum designed to make you placement-ready.</h1>
+          <p class="lead mb-0">Select a path that aligns with your goals. Every program includes mentor-led critiques, portfolio projects, and placement sprints so you graduate with proof of work for Indian recruiters.</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="floating-card">
+            <h6 class="mb-2">Included in every track</h6>
+            <ul class="list-checked mb-0">
+            <li><i class="bi bi-check-circle"></i>Weekly 1:1 mentor sessions</li>
+            <li><i class="bi bi-check-circle"></i>Portfolio-ready capstone</li>
+            <li><i class="bi bi-check-circle"></i>Resume + LinkedIn clinics for Indian hiring</li>
+            <li><i class="bi bi-check-circle"></i>Mock interviews & referrals for campus/off-campus</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading text-center mx-auto mb-5">
+        <span class="badge-soft">Explore tracks</span>
+        <h2 class="mt-3 mb-3">Pick the path that fits your ambition</h2>
+        <p class="text-muted mb-0">All programs include structured curriculum, hands-on projects, and personalized placement guidance.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">MCA (Masters in Computer Applications)</h5>
+              <span class="pill">18 months</span>
+            </div>
+            <p class="text-muted mt-2">Deep dive into algorithms, systems, and full-stack development with research-backed projects for Indian IT product teams.</p>
+            <p class="program-meta"><i class="bi bi-clock-history me-2"></i>Weekend live classes + labs</p>
+            <p class="program-meta"><i class="bi bi-clipboard-data me-2"></i>Capstone: Microservices platform for scale</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=MCA">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">BCA (Bachelor in Computer Applications)</h5>
+              <span class="pill">36 months</span>
+            </div>
+            <p class="text-muted mt-2">Foundations in programming, database design, and software engineering workflows tailored for Indian tech firms.</p>
+            <p class="program-meta"><i class="bi bi-layers me-2"></i>Capstone: SaaS product prototype</p>
+            <p class="program-meta"><i class="bi bi-people me-2"></i>Peer-led study pods for campus drives</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=BCA">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">Web Development</h5>
+              <span class="pill">12 weeks</span>
+            </div>
+            <p class="text-muted mt-2">Frontend frameworks, APIs, cloud deploys, and CI/CD with design critiques.</p>
+            <p class="program-meta"><i class="bi bi-code-slash me-2"></i>Capstone: Responsive web app for Indian users</p>
+            <p class="program-meta"><i class="bi bi-chat-dots me-2"></i>Pair programming clinics</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=Web%20Development">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">Data Analytics</h5>
+              <span class="pill">10 weeks</span>
+            </div>
+            <p class="text-muted mt-2">SQL, Python, BI dashboards, and stakeholder storytelling using real datasets from Indian domains.</p>
+            <p class="program-meta"><i class="bi bi-graph-up-arrow me-2"></i>Capstone: Executive-ready dashboard</p>
+            <p class="program-meta"><i class="bi bi-clipboard-check me-2"></i>Mock stakeholder reviews</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=Data%20Analytics">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">Cybersecurity</h5>
+              <span class="pill">14 weeks</span>
+            </div>
+            <p class="text-muted mt-2">Security fundamentals, threat modeling, and incident response with lab simulations for SOC analyst roles.</p>
+            <p class="program-meta"><i class="bi bi-shield-lock me-2"></i>Capstone: Incident response playbook</p>
+            <p class="program-meta"><i class="bi bi-hdd-network me-2"></i>Hands-on SOC drills</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=Cybersecurity">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">Product Management</h5>
+              <span class="pill">12 weeks</span>
+            </div>
+            <p class="text-muted mt-2">Strategy, discovery, and delivery with experiments, metrics, and stakeholder alignment for Indian markets.</p>
+            <p class="program-meta"><i class="bi bi-kanban me-2"></i>Capstone: Product roadmap + PRD</p>
+            <p class="program-meta"><i class="bi bi-people-fill me-2"></i>Founder AMA sessions</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=Product%20Management">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">Cloud & DevOps</h5>
+              <span class="pill">11 weeks</span>
+            </div>
+            <p class="text-muted mt-2">Cloud fundamentals, containerization, monitoring, and automation pipelines.</p>
+            <p class="program-meta"><i class="bi bi-cloud-arrow-up me-2"></i>Capstone: Scalable microservice on cloud</p>
+            <p class="program-meta"><i class="bi bi-diagram-3 me-2"></i>Infrastructure as Code workshops</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=Cloud%20%26%20DevOps">Enroll now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card-elevated p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center">
+              <h5 class="mb-1">UI/UX Design</h5>
+              <span class="pill">8 weeks</span>
+            </div>
+            <p class="text-muted mt-2">Design thinking, prototyping, usability testing, and design systems for web and mobile in Indian contexts.</p>
+            <p class="program-meta"><i class="bi bi-brush me-2"></i>Capstone: Usability-tested prototype</p>
+            <p class="program-meta"><i class="bi bi-easel me-2"></i>Design critique circles</p>
+            <div class="d-grid gap-2">
+              <a class="btn btn-outline-primary" href="contact.html">Talk to advisor</a>
+              <a class="btn btn-primary" href="enroll.html?program=UI%2FUX%20Design">Enroll now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <span class="badge-soft">Career outcomes</span>
+          <h3 class="mt-3 mb-3">Career services built into every program</h3>
+          <p class="text-muted">Your learning plan and placement plan move together. We guide you through applications, outreach, and interviews while you build your portfolio.</p>
+          <ul class="list-checked">
+            <li><i class="bi bi-check-circle"></i>ATS-ready resumes and LinkedIn positioning for Indian recruiters</li>
+            <li><i class="bi bi-check-circle"></i>Interview rehearsals with structured feedback</li>
+            <li><i class="bi bi-check-circle"></i>Referrals and introductions from our mentor network</li>
+            <li><i class="bi bi-check-circle"></i>90-day onboarding support after you start</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-elevated p-4">
+            <h6 class="mb-3">Ready to enroll?</h6>
+            <p class="text-muted">Speak with an advisor to map your background to the right track, time commitment, and mentor.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="contact.html" class="btn btn-primary">Talk to an advisor</a>
+              <a href="resources.html" class="btn btn-outline-primary">Browse resources</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="footer-brand d-flex align-items-center mb-2">
+            <i class="bi bi-mortarboard-fill me-2"></i>EduSphere
+          </div>
+          <p class="text-muted">Learning and career acceleration for students ready to ship real projects and step confidently into their next role.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white mb-3">Navigate</h6>
+          <div class="d-flex flex-column gap-2">
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white mb-3">Contact</h6>
+          <p class="mb-1">support@edusphere.in</p>
+          <p class="mb-1">+91 98765 43210</p>
+          <p class="mb-0">Plot 18, Sector 62, Noida<br>Uttar Pradesh, India</p>
+        </div>
+      </div>
+      <div class="text-center text-muted mt-4">© 2025 EduSphere. Proudly supporting students across India.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

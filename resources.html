@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | EduSphere</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <i class="bi bi-mortarboard-fill me-2"></i>EduSphere
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item auth-logged-in d-none"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item auth-logged-out"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item auth-logged-out ms-lg-3">
+            <a class="btn btn-primary px-3" href="signup.html">Sign Up</a>
+          </li>
+          <li class="nav-item auth-logged-in d-none ms-lg-3">
+            <button class="btn btn-outline-primary js-logout">Logout</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="badge mb-3">Resources</div>
+          <h1 class="mb-3">Guides, templates, and practice built for Indian students.</h1>
+          <p class="lead mb-0">EduSphere resources blend academic rigor with real-world context—from study notes and code labs to placement prep kits and mentorship playbooks for Indian campuses.</p>
+        </div>
+        <div class="col-lg-4">
+          <div class="floating-card">
+            <h6 class="mb-2">Quick links</h6>
+            <div class="d-flex flex-column gap-2">
+              <a href="#learning" class="text-decoration-none"><i class="bi bi-arrow-right-short"></i> Learning resources</a>
+              <a href="#career" class="text-decoration-none"><i class="bi bi-arrow-right-short"></i> Career toolkit</a>
+              <a href="#mentorship" class="text-decoration-none"><i class="bi bi-arrow-right-short"></i> Mentorship access</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="learning" class="section">
+    <div class="container">
+      <div class="section-heading text-center mx-auto mb-5">
+        <span class="badge-soft">Learning</span>
+        <h2 class="mt-3 mb-3">Structured study resources</h2>
+        <p class="text-muted mb-0">Stay organized with curated notes, guided labs, and checkpoints that reinforce understanding for MCA, BCA, B.Tech, and M.Tech students.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="resource-tile h-100">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-journal-text"></i></span>
+              <h6 class="mb-0">Smart notes</h6>
+            </div>
+            <p class="text-muted">Concise summaries for algorithms, databases, cloud, and UX patterns with visuals and examples relevant to Indian university syllabi.</p>
+            <div class="program-meta"><i class="bi bi-download me-1"></i>Downloadable PDFs</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="resource-tile h-100">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-terminal"></i></span>
+              <h6 class="mb-0">Code labs</h6>
+            </div>
+            <p class="text-muted">Hands-on labs for APIs, data pipelines, UI components, and automation with solution walkthroughs.</p>
+            <div class="program-meta"><i class="bi bi-clock-history me-1"></i>Weekly refresh</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="resource-tile h-100">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-puzzle"></i></span>
+              <h6 class="mb-0">Practice sets</h6>
+            </div>
+            <p class="text-muted">Timed quizzes and scenario-based prompts that mirror university assignments and placement assessments.</p>
+            <div class="program-meta"><i class="bi bi-bullseye me-1"></i>Role-aligned difficulty</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="career" class="section bg-white">
+    <div class="container">
+      <div class="section-heading text-center mx-auto mb-5">
+        <span class="badge-soft">Career</span>
+        <h2 class="mt-3 mb-3">Career toolkit</h2>
+        <p class="text-muted mb-0">Templates, scripts, and playbooks built with Indian recruiters to help you position your story.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card-elevated p-4 h-100">
+            <h5>Interview prep kit</h5>
+            <p class="text-muted">Behavioral prompts, STAR responses, system design frameworks, and whiteboard practice sequences tuned to Indian IT interviews.</p>
+            <ul class="list-checked">
+            <li><i class="bi bi-check-circle"></i>Role-specific question banks</li>
+              <li><i class="bi bi-check-circle"></i>Recorded mock examples</li>
+              <li><i class="bi bi-check-circle"></i>Follow-up email templates</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-elevated p-4 h-100">
+            <h5>Portfolio & resume kit</h5>
+            <p class="text-muted">ATS-friendly resumes, case-study storytelling, and metrics-first positioning for your projects aimed at Indian hiring panels.</p>
+            <ul class="list-checked">
+            <li><i class="bi bi-check-circle"></i>Resume + LinkedIn templates</li>
+              <li><i class="bi bi-check-circle"></i>Case study outline & examples</li>
+              <li><i class="bi bi-check-circle"></i>Pitch deck for demos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="mentorship" class="section">
+    <div class="container">
+      <div class="section-heading text-center mx-auto mb-5">
+        <span class="badge-soft">Mentorship</span>
+        <h2 class="mt-3 mb-3">Mentors on-call when you need them</h2>
+        <p class="text-muted mb-0">Stay unblocked with live office hours, career clinics, and peer support for campus and off-campus drives.</p>
+      </div>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="resource-tile mb-3">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-people"></i></span>
+              <h6 class="mb-0">Mentor office hours</h6>
+            </div>
+            <p class="text-muted mb-0">Join daily sessions to discuss code, design critiques, or placement strategy.</p>
+          </div>
+          <div class="resource-tile mb-3">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-lightbulb"></i></span>
+              <h6 class="mb-0">Career clinics</h6>
+            </div>
+            <p class="text-muted mb-0">Short workshops on networking, referrals, offers, and onboarding for Indian companies.</p>
+          </div>
+          <div class="resource-tile">
+            <div class="d-flex align-items-center mb-2">
+              <span class="icon-circle me-2"><i class="bi bi-chat-dots"></i></span>
+              <h6 class="mb-0">Peer circles</h6>
+            </div>
+            <p class="text-muted mb-0">Small-group accountability to keep weekly milestones on track before final-year placements.</p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-elevated p-4">
+            <h6 class="mb-2">Need a resource you don't see?</h6>
+            <p class="text-muted">Tell us what you need and the EduSphere team will source templates, connect you to mentors, or set up a focused lab session.</p>
+            <a href="contact.html" class="btn btn-primary">Request a resource</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="footer-brand d-flex align-items-center mb-2">
+            <i class="bi bi-mortarboard-fill me-2"></i>EduSphere
+          </div>
+          <p class="text-muted">Learning and career acceleration for students ready to ship real projects and step confidently into their next role.</p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white mb-3">Navigate</h6>
+          <div class="d-flex flex-column gap-2">
+            <a href="about.html">About</a>
+            <a href="programs.html">Programs</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h6 class="text-white mb-3">Contact</h6>
+          <p class="mb-1">support@edusphere.in</p>
+          <p class="mb-1">+91 98765 43210</p>
+          <p class="mb-0">Plot 18, Sector 62, Noida<br>Uttar Pradesh, India</p>
+        </div>
+      </div>
+      <div class="text-center text-muted mt-4">© 2025 EduSphere. Proudly supporting students across India.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
